@@ -1,6 +1,6 @@
 # Founders Agreement
 
-Wersja 0.8 (03.12.2026)
+Wersja 0.9 (03.12.2026)
 
 Uczymy się AI i budujemy z nim razem. Za darmo, na zawsze.
 
@@ -18,7 +18,7 @@ Inicjatywa przyjmuje nazwę **[TU WPISZ NAZWĘ]**.
 4. Wszystko, co Inicjatywa stworzy, każdy może za darmo używać, także komercyjnie.
 5. Każdy członek ma jeden głos.
 6. Inicjatywa nigdy nie płaci członkom.
-7. Każda współpraca z firmą albo marką na kanałach Inicjatywy jest oznaczona: #współpraca, gdy firma współpracuje z Inicjatywą, albo #współpracaprywatna, gdy z jedną osobą. Prywatnej współpracy nie przedstawia się jako współpracy Inicjatywy.
+7. Współpracę z firmą albo marką na kanałach Inicjatywy zawsze się oznacza. Współpraca z Inicjatywą to #współpraca. Każda inna to #współpracaprywatna i nie udaje współpracy Inicjatywy.
 
 ## Kto jest kim
 
