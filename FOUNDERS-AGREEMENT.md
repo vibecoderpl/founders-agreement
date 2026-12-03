@@ -16,7 +16,7 @@ Inicjatywa przyjmuje nazwę **[TU WPISZ NAZWĘ]**.
 4. Wszystko, co Inicjatywa stworzy, każdy może za darmo używać, także komercyjnie.
 5. Każdy członek ma jeden głos.
 6. Inicjatywa nigdy nie płaci członkom.
-7. Inicjatywa nigdy nie sprzedaje reklamy ani promocji. Darowizna nie daje nic w zamian.
+7. Każda współpraca z firmą albo marką na kanałach Inicjatywy jest oznaczona #współpraca, a reklama siebie albo własnego produktu #autoreklama.
 
 ## Kto jest kim
 
@@ -46,6 +46,7 @@ Na start Inicjatywa jest jedną tkanką: wszyscy członkowie razem.
 1. Wszystko należy do Inicjatywy, nigdy do jednej osoby. Kto zakłada dla Inicjatywy jakiekolwiek konto albo domenę, nie może być jedyną osobą z dostępem.
 2. Każdy wkład jest na licencji MIT (kod) albo CC BY 4.0 (reszta), nieodwołalnie.
 3. Kto bierze udział w live i dyskusjach Inicjatywy, zgadza się, że Inicjatywa może publikować i używać nagrań z jego wizerunkiem i głosem.
+4. Sprzęt Inicjatywy jest na publicznej liście i wraca do Inicjatywy, gdy jego opiekun odchodzi.
 
 ## Później
 
