@@ -50,13 +50,13 @@ Na start Inicjatywa jest jedną tkanką: wszyscy członkowie razem.
 3. O ważnych sprawach decyduje ponad połowa wszystkich członków. Są to: przyjęcie i usunięcie członka, zmiana zasad oraz wydawanie pieniędzy. Głosowanie trwa wtedy 7 dni.
 4. Każdy członek może wyciszyć uczestnika na czas do 7 dni. O dłuższym wyciszeniu albo usunięciu uczestnika z Inicjatywy decyduje ponad połowa głosujących, przy udziale co najmniej 1/3 członków.
 5. Przy spamie, rajdzie albo sabotażu każdy członek może od razu usunąć uczestnika albo zawiesić dostęp członka. Blokada wygasa po 3 dniach, jeśli głosowanie jej nie potwierdzi.
-6. Uczestnik, członek, Lider który złamał jądro albo fundament, jest usuwany z Inicjatywy od razu, gdy 2 członków pokaże publiczny dowód. W ciągu 7 dni może się odwołać i wtedy decyduje ponad połowa wszystkich członków. Nigdy więcej nie zostanie uczestnikiem, członkiem bądź liderem.
+6. Uczestnik, członek albo lider, który złamał jądro albo fundament, jest usuwany z Inicjatywy od razu, gdy 2 członków pokaże publiczny dowód. W ciągu 7 dni może się odwołać i wtedy decyduje ponad połowa wszystkich członków. Nigdy więcej nie zostanie uczestnikiem, członkiem bądź liderem.
 7. Z innego powodu członka usuwa ponad połowa wszystkich członków. Dowód jest publiczny, a oskarżony ma 7 dni na odpowiedź.
 
 ## Pieniądze
 
 1. Inicjatywa może zbierać i zarabiać pieniądze, także przez współprace z firmami i markami, ale wydaje je tylko na projekty: sprzęt, narzędzia i usługi.
-2. Nie ma pensji, wynagrodzeń dla uczestników, członków ani liderów.
+2. Nie ma pensji ani wynagrodzeń dla uczestników, członków ani liderów.
 3. Na kanałach Inicjatywy zawsze oznacza się każdą współpracę z firmą lub marką — zarówno współpracę Inicjatywy (#współpraca), jak i prywatną współpracę uczestnika, członka lub lidera (#współpracaprywatna).
 
 ## Głos Inicjatywy
@@ -88,4 +88,4 @@ Gdy członków będzie więcej niż 50, a najpóźniej po 2 latach, dopisujemy z
 
 To nie jest akt prawny ani umowa w sensie prawnym, tylko umowa dżentelmeńska. Gdzie zasady milczą, kierujemy się ich duchem i rozsądkiem. Gdy ktoś ją złamie, społeczność idzie za tymi, którzy się jej trzymają. W przyszłości Inicjatywa może przyjąć formę prawną, a jej statut przejmie te zasady.
 
-Wersja 0.11 (03.12.2026)
+Wersja 0.12 (03.12.2026)
