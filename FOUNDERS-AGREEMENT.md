@@ -1,6 +1,6 @@
 # Founders Agreement
 
-Wersja 0.2 (03.12.2026)
+Wersja 0.3 (03.12.2026)
 
 Uczymy się AI i budujemy z nim razem. Za darmo, na zawsze.
 
@@ -40,7 +40,7 @@ Na start Inicjatywa jest jedną tkanką: wszyscy członkowie razem.
 
 ## Pieniądze
 
-1. Inicjatywa może zbierać pieniądze, ale wydaje je tylko na projekty: sprzęt, narzędzia i usługi.
+1. Inicjatywa może zbierać i zarabiać pieniądze, także przez współprace z firmami i markami, ale wydaje je tylko na projekty: sprzęt, narzędzia i usługi.
 2. Nie ma pensji ani wynagrodzeń dla nikogo.
 
 ## Własność
