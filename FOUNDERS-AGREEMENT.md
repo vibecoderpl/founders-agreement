@@ -1,6 +1,6 @@
 # Founders Agreement
 
-Wersja 0.9 (03.12.2026)
+Wersja 0.10 (03.12.2026)
 
 Uczymy się AI i budujemy z nim razem. Za darmo, na zawsze.
 
@@ -47,7 +47,7 @@ Na start Inicjatywa jest jedną tkanką: wszyscy członkowie razem.
 
 1. W imieniu całej Inicjatywy wypowiadają się tylko członkowie wybrani przez ponad połowę wszystkich członków.
 2. Wybranych jest najwyżej 5.
-3. Kadencja trwa rok. Po 2 kadencjach z rzędu trzeba zrobić co najmniej rok przerwy, a potem można wrócić.
+3. Kadencja trwa rok. Każdy może mieć najwyżej 2 kadencje w życiu i nigdy więcej nie wraca.
 4. Ponad połowa wszystkich członków może odwołać wybranego w każdej chwili.
 5. Całe wynagrodzenie za wystąpienie w imieniu Inicjatywy trafia do Inicjatywy.
 
