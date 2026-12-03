@@ -1,5 +1,7 @@
 # Founders Agreement
 
+Wersja 0.2 (03.12.2026)
+
 Uczymy się AI i budujemy z nim razem. Za darmo, na zawsze.
 
 Stosujemy brutalny darwinizm wobec tego, co nie działa.
@@ -16,7 +18,7 @@ Inicjatywa przyjmuje nazwę **[TU WPISZ NAZWĘ]**.
 4. Wszystko, co Inicjatywa stworzy, każdy może za darmo używać, także komercyjnie.
 5. Każdy członek ma jeden głos.
 6. Inicjatywa nigdy nie płaci członkom.
-7. Każda współpraca z firmą albo marką na kanałach Inicjatywy jest oznaczona #współpraca, a reklama siebie albo własnego produktu #autoreklama.
+7. Każda współpraca z firmą albo marką na kanałach Inicjatywy jest oznaczona #współpraca.
 
 ## Kto jest kim
 
